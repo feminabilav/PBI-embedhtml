@@ -1,0 +1,42 @@
+<!-- Copyright (c) Microsoft Corporation.
+Licensed under the MIT license. -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Power BI Embedded sample</title>
+    <link rel="stylesheet" href="lib/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header class="embed-container col-lg-12 col-md-12 col-sm-12 shadow">
+        <p>
+            Power BI Embedded Sample
+        </p>
+    </header>
+    <main class="row">
+        <section id="text-container" class="embed-container flex-container col-lg-12 col-md-12 col-sm-12 mb-0 mt-4">
+          <iframe title="Sales Opportunity" width="1140" height="541.25" src="https://app.powerbi.com/reportEmbed?reportId=78c73631-df69-47d2-acda-218b723d1fcf&autoAuth=true&ctid=9bcac096-d3bb-45ce-b126-54865638b88c" frameborder="0" allowFullScreen="true"></iframe>
+        </section>
+
+    </main>
+    <footer class="embed-container col-lg-12 col-md-12 col-sm-12 mb-0 mt-4">
+        <p class="text-center">
+            For Live demo and more code samples please visit <a
+            href="https://aka.ms/pbijs">https://aka.ms/pbijs</a>
+            <br>
+            For JavaScript API, please visit <a
+            href="https://aka.ms/PowerBIjs">https://aka.ms/PowerBIjs</a>
+        </p>
+    </footer>
+    <script src="lib/jquery/dist/jquery.min.js"></script>
+    <script src="lib/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="lib/powerbi-client/dist/powerbi.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
